@@ -17,6 +17,7 @@ import {
   ArrowUpRight,
   ChevronDown,
   Mail,
+  Phone,
   Send,
   ShieldCheck,
 } from 'lucide-react'
@@ -1248,8 +1249,22 @@ function Footer() {
           >
             <Mail size={16} /> {STUDIO_EMAIL}
           </a>
+          <a
+            href="tel:+2348038282098"
+            className="mt-3 flex items-center gap-2 text-sm text-slate-300 transition-colors hover:text-white"
+          >
+            <Phone size={16} /> +234 803 828 2098
+          </a>
           <p className="mt-6 text-xs text-slate-500">
             Rollyadams WebStudio is operated by Rollyadams Techworld Ltd.
+          </p>
+          <p className="mt-2 text-xs text-slate-500">
+            Rollyadams Techworld Ltd also operates{' '}
+            <a href="https://pickhop.com.ng" className="underline hover:text-white">PICKHOP</a>,
+            a ride-hailing app.
+          </p>
+          <p className="mt-2 text-xs text-slate-500">
+            Registered office: 112 Awolowo Road, Awolowo Wayotaota, Ota, Ogun State, Nigeria
           </p>
           <p className="mt-2 inline-flex items-center gap-2 text-xs text-slate-400">
             <ShieldCheck size={14} className="text-gold" />
@@ -1267,7 +1282,7 @@ function Footer() {
           <span className="flex items-center gap-4">
             <a href="/privacy.html" className="hover:text-white">Privacy</a>
             <a href="/terms.html" className="hover:text-white">Terms</a>
-            <span>RC 9930816 · Lagos, Nigeria</span>
+            <span>RC 9930816 · Ota, Ogun State, Nigeria</span>
           </span>
         </div>
       </div>
